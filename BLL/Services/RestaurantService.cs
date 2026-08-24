@@ -15,6 +15,11 @@ namespace BLL.Services
             this.mapper = mapper;
         }
 
+        public List<RestaurantDTO> GetAll()
+        {
+            return mapper.Map<List<RestaurantDTO>>(restaurantRepo.GetAll());
+        }
+
         public RestaurantDTO GetById(int id)
         {
             var restaurant = restaurantRepo.GetById(id);

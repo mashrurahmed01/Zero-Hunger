@@ -51,6 +51,7 @@ public partial class ZeroHungerDbContext : DbContext
 
             entity.HasOne(d => d.Employee).WithMany(p => p.CollectionRequests)
                 .HasForeignKey(d => d.EmployeeId)
+                .IsRequired(false)
                 .OnDelete(DeleteBehavior.ClientSetNull)
                 .HasConstraintName("FK_CollectionRequests_Employees");
 

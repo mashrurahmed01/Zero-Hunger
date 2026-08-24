@@ -1,7 +1,6 @@
 ﻿using AutoMapper;
 using BLL.DTOs;
 using DAL.EF.Tables;
-using static System.Runtime.InteropServices.JavaScript.JSType;
 
 namespace BLL.Profiles
 {
@@ -13,6 +12,19 @@ namespace BLL.Profiles
                 .ForMember(d => d.RestaurantName, o => o.MapFrom(s => s.Restaurant != null ? s.Restaurant.Name : null))
                 .ForMember(d => d.EmployeeName, o => o.MapFrom(s => s.Employee != null ? s.Employee.Name : null))
                 .ForMember(d => d.DistributionLocation, o => o.MapFrom(s => s.Distribution != null ? s.Distribution.Location : null));
+
+            CreateMap<CreateCollectionRequestDTO, CollectionRequest>()
+                .ForMember(d => d.Id, o => o.Ignore())
+                .ForMember(d => d.RestaurantId, o => o.Ignore())
+                .ForMember(d => d.EmployeeId, o => o.Ignore())
+                .ForMember(d => d.Status, o => o.Ignore())
+                .ForMember(d => d.CreatedAt, o => o.Ignore())
+                .ForMember(d => d.AcceptedAt, o => o.Ignore())
+                .ForMember(d => d.CollectedAt, o => o.Ignore())
+                .ForMember(d => d.CompletedAt, o => o.Ignore())
+                .ForMember(d => d.Restaurant, o => o.Ignore())
+                .ForMember(d => d.Employee, o => o.Ignore())
+                .ForMember(d => d.Distribution, o => o.Ignore());
 
             CreateMap<Restaurant, RestaurantDTO>();
             CreateMap<Employee, EmployeeDTO>();

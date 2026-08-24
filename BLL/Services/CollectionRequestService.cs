@@ -33,7 +33,7 @@ namespace BLL.Services
 
             var request = mapper.Map<CollectionRequest>(dto);
             request.RestaurantId = restaurantId;
-            request.EmployeeId = 0;
+            request.EmployeeId = null;
             request.Status = "Pending";
             request.CreatedAt = DateTime.Now;
 
@@ -136,7 +136,7 @@ namespace BLL.Services
             {
                 CollectRequestId = request.Id,
                 Location = dto.Location,
-                
+                Notes = dto.Notes ?? string.Empty,
                 DistributedAt = DateTime.Now
             };
 

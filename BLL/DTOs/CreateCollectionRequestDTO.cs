@@ -15,18 +15,5 @@ namespace BLL.DTOs
 
         [Required]
         public DateTime PreserveUntil { get; set; }
-        [Required]
-        public DateTime CreatedAt { get; set; }
-        [Required]
-        public DateTime AcceptedAt { get; set; }
-        [Required]
-        public DateTime CollectedAt { get; set; }
-        [Required]
-        public DateTime CompletedAt { get; set; }
-        [Required]
-        public string Status { get; set; }
-        
-
-        
     }
 }

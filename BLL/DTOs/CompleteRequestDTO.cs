@@ -7,8 +7,10 @@ namespace BLL.DTOs
 {
     public class CompleteRequestDTO
     {
-        [Required] 
+        [Required]
         public string Location { get; set; }
+
+        public string? Notes { get; set; }
        
     }
 }

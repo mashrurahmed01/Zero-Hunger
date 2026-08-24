@@ -9,7 +9,7 @@ public partial class CollectionRequest
 
     public int RestaurantId { get; set; }
 
-    public int EmployeeId { get; set; }
+    public int? EmployeeId { get; set; }
 
     public string FoodDescription { get; set; } = null!;
 
@@ -21,15 +21,15 @@ public partial class CollectionRequest
 
     public DateTime CreatedAt { get; set; }
 
-    public DateTime AcceptedAt { get; set; }
+    public DateTime? AcceptedAt { get; set; }
 
-    public DateTime CollectedAt { get; set; }
+    public DateTime? CollectedAt { get; set; }
 
-    public DateTime CompletedAt { get; set; }
+    public DateTime? CompletedAt { get; set; }
 
     public virtual Distribution? Distribution { get; set; }
 
-    public virtual Employee Employee { get; set; } = null!;
+    public virtual Employee? Employee { get; set; }
 
     public virtual Restaurant Restaurant { get; set; } = null!;
 }

@@ -12,11 +12,9 @@ namespace BLL.DTOs
         [Required]
         public string Name { get; set; }
         [Required]
-        public string Address { get; set; }
+        public string Phone { get; set; }
         [Required]
-        public string Contact { get; set; }
-        [Required]
-        public string IsAvailable { get; set; }
+        public bool IsAvailable { get; set; }
         [Required, EmailAddress]
         public string Email { get; set; }
     }

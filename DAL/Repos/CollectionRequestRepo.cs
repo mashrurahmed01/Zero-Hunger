@@ -37,6 +37,7 @@ namespace DAL.Repos
             public List<CollectionRequest> GetByRestaurantId(int restaurantId)
             {
                 return db.CollectionRequests
+                    .Include(c => c.Restaurant)
                     .Include(c => c.Employee)
                     .Include(c => c.Distribution)
                     .Where(c => c.RestaurantId == restaurantId)
